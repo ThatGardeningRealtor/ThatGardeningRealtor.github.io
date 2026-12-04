@@ -214,18 +214,30 @@
   .stands + .stack > .pill{border:2px solid var(--gold);}
   .stands .pair .pill{
     justify-content:center;
-    text-align:center;
+    align-items:flex-start;
+    text-align:left;
+    gap:8px;
     padding:14px 10px;
     font-size:15px;
     font-weight:700;
     line-height:1.25;
   }
   .stands .pair .pill .ico{display:none;}
+  .stands .pair .pill .brand-dot{
+    width:9px;
+    height:9px;
+    border-radius:50%;
+    flex:none;
+    margin-top:5px;
+  }
+  .stands .pair .pill .brand-dot-nextdoor{background:var(--green);}
+  .stands .pair .pill .brand-dot-facebook{background:#1877F2;}
   .stands .pair .pill .label{
-    flex:1;
+    flex:0 1 auto;
     min-width:0;
     white-space:normal;
     line-height:1.25;
+    text-align:left;
   }
   .stand-list{
     width:100%;
@@ -436,10 +448,12 @@
     <div class="pair">
     <a class="pill" href="https://nextdoor.com/g/rokbaivyq/" target="_blank" rel="noopener">
       <svg class="ico" viewBox="0 0 24 24"><path d="M12 22V11"/><path d="M12 11c0-4 3-7 8-7 0 5-3 7-8 7Z"/><path d="M12 15c0-3-2-5-6-5 0 4 2 5 6 5Z"/></svg>
+      <span class="brand-dot brand-dot-nextdoor" aria-hidden="true"></span>
       <span class="label">Little Red House<br>Nextdoor</span>
     </a>
     <a class="pill" href="https://www.facebook.com/GetRealtyTx" target="_blank" rel="noopener">
       <svg class="ico" viewBox="0 0 24 24"><path d="M15 8h2V4h-2a4 4 0 0 0-4 4v2H9v4h2v6h3v-6h2.5l.5-4H14V9a1 1 0 0 1 1-1Z"/></svg>
+      <span class="brand-dot brand-dot-facebook" aria-hidden="true"></span>
       <span class="label">Facebook</span>
     </a>
     </div>
