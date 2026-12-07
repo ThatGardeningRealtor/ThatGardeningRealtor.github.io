@@ -88,6 +88,7 @@
     Every field below has a "name" attribute so submissions arrive labeled.
   -->
   <form action="https://formspree.io/f/mkjgvewg" method="POST">
+    <input type="hidden" name="version" id="version-field" value="none">
     <input type="hidden" name="_subject" value="New Buyer Intake Questionnaire submission">
     <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
@@ -328,5 +329,12 @@
     210-942-0487 · chris@getrealtytx.com · getrealtytx.com · Let's Grow
   </footer>
 </div>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const v = params.get("v");
+  if (v) {
+    document.getElementById("version-field").value = v;
+  }
+</script>
 </body>
 </html>
